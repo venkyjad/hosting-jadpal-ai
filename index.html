@@ -4,7 +4,7 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>jadpal.ai: AI Automation for Business Owners</title>
 
   <!-- Meta Pixel Code -->
@@ -85,11 +85,12 @@
     }
 
     .eyebrow{
-      display:inline-flex;align-items:center;gap:6px;
-      background:var(--red-bg);
-      border:1px solid rgba(248,113,113,0.25);
-      border-radius:100px;padding:7px 14px;
-      font-size:15px;font-weight:500;color:var(--red);
+      display:inline-flex;align-items:center;gap:7px;
+      background:rgba(45,212,191,0.12);
+      border:1px solid var(--border-teal);
+      border-radius:100px;padding:7px 16px;
+      font-size:15px;font-weight:600;color:var(--accent);
+      letter-spacing:.2px;
       opacity:0;transform:translateY(30px);
       animation:rise .55s ease forwards;
       backdrop-filter:blur(8px);
@@ -167,6 +168,35 @@
     }
     .btn-dark__glow,.btn-dark__stroke,.btn-dark__fill{display:none;}
     .btn-dark__label{position:relative;z-index:1;}
+
+    /* CTA MICROCOPY — risk reversal under every button */
+    .cta-microcopy{
+      font-size:14px;font-weight:500;
+      color:var(--text-2);text-align:center;
+      margin-top:2px;letter-spacing:.1px;
+    }
+    .cta-microcopy strong{color:var(--accent);font-weight:700;}
+
+    /* SCROLL CUE under hero */
+    .scroll-cue{
+      font-size:14px;font-weight:600;
+      color:var(--accent);letter-spacing:.3px;
+      opacity:0;transform:translateY(30px);
+      animation:rise .55s .3s ease forwards, bob 1.8s 1s ease-in-out infinite;
+    }
+    @keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(5px);}}
+
+    /* STICKY MOBILE CTA — appears after the user scrolls past the VSL */
+    .sticky-cta{
+      position:fixed;left:0;right:0;bottom:0;z-index:50;
+      display:none;justify-content:center;
+      padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+      background:linear-gradient(to top, rgba(7,30,27,0.98) 60%, rgba(7,30,27,0));
+      backdrop-filter:blur(8px);
+      transform:translateY(120%);transition:transform .3s ease;
+    }
+    .sticky-cta.show{transform:translateY(0);}
+    .sticky-cta .btn-cta{width:100%;max-width:420px;padding:15px 24px;font-size:18px;}
 
     /* VSL */
     .vsl-section{
@@ -383,6 +413,7 @@
       .videos-grid{grid-template-columns:1fr;gap:20px;}
       .video-caption{font-size:17px;}
       .footer-band{padding:40px 0;}
+      .sticky-cta{display:flex;}
     }
 
     @media(min-width:810px) and (max-width:1199px){
@@ -404,7 +435,7 @@
     <div class="hero">
 
       <div class="eyebrow">
-        ⚠️ This page is only for business owners and founders
+        🔒 For business owners &amp; founders only
       </div>
 
       <div class="headline">
@@ -422,9 +453,12 @@
       </div>
 
       <p class="hero-body">
-        If you run a business and your team is still doing <strong>manually what a machine does in 30 seconds</strong>
-        and see if you qualify to join the <strong>founders who got their operations on autopilot.</strong>
+        If you run a business and your team is still doing <strong>manually what a machine does in 30 seconds</strong>,
+        watch the 2-minute video below and see if you qualify to join the
+        <strong>founders who got their operations on autopilot.</strong>
       </p>
+
+      <div class="scroll-cue">▼ Watch how it works</div>
 
     </div>
   </div>
@@ -449,12 +483,13 @@
       </div>
 
       <div class="vsl-cta-wrap">
-        <a class="btn-cta" href="application.html">
+        <a class="btn-cta cta-apply" href="schedule.html">
           <div class="btn-cta__glow"></div>
           <div class="btn-cta__stroke"></div>
           <div class="btn-cta__fill"></div>
-          <span class="btn-cta__label">See if you qualify</span>
+          <span class="btn-cta__label">See if I qualify</span>
         </a>
+        <p class="cta-microcopy"><strong>Free</strong> automation audit · Takes 60 seconds · Only a few spots left this month</p>
 
         <p class="vsl-subtext">
           Running a business with <strong>manual work eating your time?</strong> Click to apply and see if you qualify to join the
@@ -524,13 +559,14 @@
   </div>
 
   <div class="container">
-    <div class="proof-cta reveal">
-      <a class="btn-dark" href="application.html">
-        <div class="btn-dark__glow"></div>
-        <div class="btn-dark__stroke"></div>
-        <div class="btn-dark__fill"></div>
-        <span class="btn-dark__label">Click here to Apply</span>
+    <div class="proof-cta reveal" style="flex-direction:column;gap:12px;">
+      <a class="btn-cta cta-apply" href="schedule.html">
+        <div class="btn-cta__glow"></div>
+        <div class="btn-cta__stroke"></div>
+        <div class="btn-cta__fill"></div>
+        <span class="btn-cta__label">See if I qualify</span>
       </a>
+      <p class="cta-microcopy"><strong>Free</strong> automation audit · Takes 60 seconds · Only a few spots left this month</p>
     </div>
   </div>
 </section>
@@ -573,13 +609,14 @@
 
     </div>
 
-    <div style="display:flex;justify-content:center;margin-top:48px;" class="reveal">
-      <a class="btn-cta" href="application.html">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:48px;" class="reveal">
+      <a class="btn-cta cta-apply" href="schedule.html">
         <div class="btn-cta__glow"></div>
         <div class="btn-cta__stroke"></div>
         <div class="btn-cta__fill"></div>
-        <span class="btn-cta__label">See if you qualify</span>
+        <span class="btn-cta__label">See if I qualify</span>
       </a>
+      <p class="cta-microcopy"><strong>Free</strong> automation audit · Takes 60 seconds · Only a few spots left this month</p>
     </div>
 
   </div>
@@ -591,6 +628,19 @@
 <footer class="footer-band">
   <div class="container">
     <div class="footer-inner">
+
+      <div class="reveal" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;">
+        <p style="font-size:26px;font-weight:700;letter-spacing:-0.02em;max-width:560px;">
+          Ready to get <span style="color:var(--accent)">20+ hours</span> back every week?
+        </p>
+        <a class="btn-cta cta-apply" href="schedule.html">
+          <div class="btn-cta__glow"></div>
+          <div class="btn-cta__stroke"></div>
+          <div class="btn-cta__fill"></div>
+          <span class="btn-cta__label">See if I qualify</span>
+        </a>
+        <p class="cta-microcopy"><strong>Free</strong> automation audit · Takes 60 seconds · Only a few spots left this month</p>
+      </div>
 
       <div class="footer-logo-circle reveal">
         <img src="images/logo.png" alt="jadpal.ai" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
@@ -606,9 +656,35 @@
 </footer>
 
 <!-- ================================================================
+     STICKY MOBILE CTA
+================================================================ -->
+<div class="sticky-cta" id="stickyCta">
+  <a class="btn-cta cta-apply" href="schedule.html">
+    <span class="btn-cta__label">See if I qualify →</span>
+  </a>
+</div>
+
+<!-- ================================================================
      SCRIPTS
 ================================================================ -->
 <script>
+  // Fire a Meta Pixel Lead event on every CTA click so ad delivery
+  // can optimize for the action that matters, not just PageView.
+  document.querySelectorAll('.cta-apply').forEach(el => {
+    el.addEventListener('click', () => {
+      if (window.fbq) fbq('track', 'Lead', { content_name: 'application_cta' });
+    });
+  });
+
+  // Reveal the sticky mobile CTA once the user scrolls past the hero/VSL.
+  const sticky = document.getElementById('stickyCta');
+  if (sticky) {
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > window.innerHeight * 0.8) sticky.classList.add('show');
+      else sticky.classList.remove('show');
+    }, { passive: true });
+  }
+
   // Scroll reveal
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });

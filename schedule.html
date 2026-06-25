@@ -1,0 +1,201 @@
+<!doctype html>
+<html dir="ltr" lang="en">
+<head>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book your free audit – jadpal.ai</title>
+  <meta name="description" content="You qualified. Book your free automation audit call below.">
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1368968941737627');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1368968941737627&ev=PageView&noscript=1"/></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent:       #2dd4bf;
+      --accent-glow:  rgba(45,212,191,0.35);
+      --text-1:       #ffffff;
+      --text-2:       rgba(255,255,255,0.65);
+      --border:       rgba(255,255,255,0.12);
+      --border-teal:  rgba(45,212,191,0.35);
+      --glass:        rgba(255,255,255,0.07);
+      --card-shadow:  0 4px 24px rgba(0,0,0,0.35),0 1px 0 rgba(255,255,255,0.06) inset;
+    }
+
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    html{scroll-behavior:smooth;}
+    body{
+      background:linear-gradient(160deg,#071e1b 0%,#0d3530 45%,#093028 70%,#071e1b 100%) fixed;
+      color:var(--text-1);
+      font-family:'Inter',sans-serif;
+      font-size:16px;line-height:1.5;
+      -webkit-font-smoothing:antialiased;
+      overflow-x:hidden;min-height:100vh;
+    }
+    a{text-decoration:none;color:inherit;}
+
+    .container{width:100%;max-width:1200px;margin:0 auto;padding:0 20px;}
+
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:20px 0;border-bottom:1px solid var(--border);
+    }
+    .nav-logo{font-size:20px;font-weight:900;letter-spacing:-0.04em;color:var(--accent);}
+
+    .page-header{
+      text-align:center;padding:48px 20px 8px;
+      opacity:0;transform:translateY(30px);
+      animation:rise .55s ease forwards;
+    }
+
+    .check-ring{
+      width:72px;height:72px;border-radius:50%;
+      background:rgba(45,212,191,0.12);
+      border:1.5px solid var(--border-teal);
+      display:flex;align-items:center;justify-content:center;
+      margin:0 auto 24px;
+      box-shadow:0 0 32px rgba(45,212,191,0.15);
+    }
+    .check-ring svg{width:34px;height:34px;}
+
+    .page-header h1{
+      font-size:46px;font-weight:700;
+      letter-spacing:-0.03em;line-height:1.1;color:var(--text-1);
+    }
+    .page-header p{
+      margin:14px auto 0;font-size:18px;font-weight:400;color:var(--text-2);
+      max-width:600px;
+    }
+    .page-header p strong{color:var(--text-1);font-weight:700;}
+
+    .steps{
+      display:flex;justify-content:center;flex-wrap:wrap;gap:10px;
+      margin:22px auto 0;
+    }
+    .step{
+      display:inline-flex;align-items:center;gap:8px;
+      font-size:13px;font-weight:600;color:var(--text-2);
+      background:var(--glass);border:1px solid var(--border);
+      border-radius:100px;padding:7px 14px;
+    }
+    .step.done{color:var(--accent);border-color:var(--border-teal);}
+    .step.active{color:var(--text-1);border-color:var(--accent);}
+
+    .cal-wrap{
+      width:100%;max-width:900px;margin:28px auto 0;padding:0 20px 80px;
+      opacity:0;animation:rise .55s .2s ease forwards;
+    }
+    #cal-inline{
+      width:100%;min-height:700px;
+      border-radius:20px;overflow:hidden;
+      background:var(--glass);outline:1px solid var(--border);
+    }
+    #cal-inline iframe{border-radius:20px;}
+
+    .footer-band{
+      background:rgba(0,0,0,0.3);border-top:1px solid var(--border);
+      padding:40px 0;text-align:center;
+    }
+    .footer-copy{font-size:14px;font-weight:400;color:var(--text-2);}
+
+    @keyframes rise{to{opacity:1;transform:translateY(0);}}
+
+    @media(max-width:600px){
+      .page-header h1{font-size:30px;}
+      .page-header p{font-size:15px;}
+      #cal-inline{min-height:640px;}
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <nav class="nav">
+    <span class="nav-logo">jadpal.ai</span>
+  </nav>
+</div>
+
+<div class="page-header">
+  <div class="check-ring">
+    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="18" cy="18" r="17" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.4"/>
+      <path d="M10 18.5L15.5 24L26 13" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <h1>You're in. Last step — book your call.</h1>
+  <p>
+    Pick a time below for your <strong>free automation audit</strong>. We'll map out exactly where
+    your team is losing hours and what we'd automate first. <strong>Spots are limited</strong> — grab yours now.
+  </p>
+
+  <div class="steps">
+    <span class="step done">✓ Watched</span>
+    <span class="step done">✓ Applied</span>
+    <span class="step active">3 · Book your call</span>
+  </div>
+</div>
+
+<div class="cal-wrap">
+  <!-- Cal.com inline embed renders into this div -->
+  <div id="cal-inline"></div>
+</div>
+
+<footer class="footer-band">
+  <p class="footer-copy">jadpal.ai &copy; 2026 &ndash; All rights reserved.</p>
+</footer>
+
+<!-- ================================================================
+     Cal.com inline embed
+     ▼▼▼  REPLACE  YOUR-HANDLE/automation-audit  WITH YOUR REAL CAL.COM LINK  ▼▼▼
+     It's just the part after cal.com/  — e.g. for https://cal.com/jadpal/audit
+     the calLink is  "jadpal/audit".
+================================================================ -->
+<script type="text/javascript">
+  (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+
+  Cal("init", "audit", { origin: "https://cal.com" });
+
+  Cal.ns.audit("inline", {
+    elementOrSelector: "#cal-inline",
+    calLink: "jadpal-venkatesh/jadpal-discovery",
+    config: { layout: "month_view", theme: "dark" }
+  });
+
+  Cal.ns.audit("ui", {
+    theme: "dark",
+    cssVarsPerTheme: { dark: { "cal-brand": "#2dd4bf" } },
+    hideEventTypeDetails: false,
+    layout: "month_view"
+  });
+
+  // Fire the Meta Pixel 'Schedule' event the moment a booking completes —
+  // the real bottom-of-funnel conversion for ad optimization.
+  Cal.ns.audit("on", {
+    action: "bookingSuccessful",
+    callback: function () {
+      if (typeof fbq !== 'undefined') fbq('track', 'Schedule');
+    }
+  });
+</script>
+
+</body>
+</html>
