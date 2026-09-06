@@ -1,12 +1,12 @@
 <!doctype html>
 <html dir="ltr" lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You're booked — Jadpal Venkatesh</title>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>Application received – jadpal.ai</title>
-  <meta name="description" content="Thanks for applying to jadpal.ai. We'll be in touch shortly.">
+  <meta name="robots" content="noindex">
 
   <!-- Meta Pixel Code -->
   <script>
@@ -20,151 +20,58 @@
     'https://connect.facebook.net/en_US/fbevents.js');
     fbq('init', '1368968941737627');
     fbq('track', 'PageView');
-    fbq('track', 'Lead');
+    fbq('track', 'Schedule');
   </script>
   <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1368968941737627&ev=Lead&noscript=1"/></noscript>
+    src="https://www.facebook.com/tr?id=1368968941737627&ev=PageView&noscript=1"/></noscript>
   <!-- End Meta Pixel Code -->
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --accent:       #2dd4bf;
-      --accent-glow:  rgba(45,212,191,0.35);
-      --text-1:       #ffffff;
-      --text-2:       rgba(255,255,255,0.65);
-      --border:       rgba(255,255,255,0.12);
-      --border-teal:  rgba(45,212,191,0.35);
-      --glass:        rgba(255,255,255,0.07);
-      --card-shadow:  0 4px 24px rgba(0,0,0,0.35),0 1px 0 rgba(255,255,255,0.06) inset;
+    :root{
+      --paper:#FAF8F4;--card:#FFFFFF;--ink:#131519;--ink-2:#4C525A;--ink-3:#878E97;
+      --line:rgba(19,21,25,.13);--line-soft:rgba(19,21,25,.07);--accent:#17513E;
     }
-
+    @media (prefers-color-scheme: dark){
+      :root{
+        --paper:#0D0F11;--card:#151819;--ink:#F3F1ED;--ink-2:#A8AFB6;--ink-3:#767D85;
+        --line:rgba(243,241,237,.15);--line-soft:rgba(243,241,237,.08);--accent:#77D0AC;
+      }
+    }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-    html{scroll-behavior:smooth;}
     body{
-      background:linear-gradient(160deg,#071e1b 0%,#0d3530 45%,#093028 70%,#071e1b 100%) fixed;
-      color:var(--text-1);
-      font-family:'Inter',sans-serif;
-      font-size:16px;line-height:1.5;
-      -webkit-font-smoothing:antialiased;
-      min-height:100vh;
-      display:flex;flex-direction:column;
+      background:var(--paper);color:var(--ink);
+      font-family:'Inter',system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.6;
+      -webkit-font-smoothing:antialiased;min-height:100vh;
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      text-align:center;padding:40px 24px;
     }
-    a{text-decoration:none;color:inherit;}
-
-    .container{width:100%;max-width:1200px;margin:0 auto;padding:0 20px;}
-
-    .nav{
-      display:flex;align-items:center;justify-content:space-between;
-      padding:20px 0;border-bottom:1px solid var(--border);
-    }
-    .nav-logo{font-size:20px;font-weight:900;letter-spacing:-0.04em;color:var(--accent);}
-
-    .main{
-      flex:1;display:flex;align-items:center;justify-content:center;
-      padding:60px 20px;
-    }
-
-    .card{
-      background:var(--glass);
-      border:1px solid rgba(255,255,255,0.13);
-      border-radius:24px;padding:64px 48px;
-      max-width:560px;width:100%;text-align:center;
-      box-shadow:var(--card-shadow),0 0 80px rgba(45,212,191,0.06);
-      backdrop-filter:blur(16px);
-      -webkit-backdrop-filter:blur(16px);
-      opacity:0;transform:translateY(30px);
-      animation:rise .55s ease forwards;
-    }
-
-    .check-ring{
-      width:80px;height:80px;border-radius:50%;
-      background:rgba(45,212,191,0.12);
-      border:1.5px solid var(--border-teal);
+    a{color:inherit;text-decoration:none;}
+    .mark{
+      width:54px;height:54px;border-radius:50%;
+      border:1px solid var(--accent);color:var(--accent);
       display:flex;align-items:center;justify-content:center;
-      margin:0 auto 28px;
-      box-shadow:0 0 32px rgba(45,212,191,0.15);
+      font-size:24px;margin-bottom:28px;
     }
-    .check-ring svg{width:36px;height:36px;}
-
     h1{
-      font-size:38px;font-weight:700;
-      letter-spacing:-0.03em;line-height:1.1;
-      color:var(--text-1);margin-bottom:16px;
+      font-family:'Newsreader',Georgia,serif;font-weight:400;
+      font-size:clamp(32px,5vw,46px);line-height:1.1;letter-spacing:-.022em;
     }
-
-    .sub{
-      font-size:17px;font-weight:400;
-      color:var(--text-2);line-height:1.6;
-      margin-bottom:36px;
+    p{margin-top:18px;color:var(--ink-2);max-width:34em;font-size:17.5px;}
+    .home{
+      margin-top:34px;font-size:14.5px;color:var(--ink-2);
+      border-bottom:1px solid var(--line);padding-bottom:2px;
     }
-    .sub strong{color:var(--text-1);font-weight:700;}
-
-    .btn-back{
-      display:inline-flex;align-items:center;justify-content:center;
-      padding:14px 28px;border-radius:100px;
-      font-size:16px;font-weight:700;color:var(--accent);
-      background:rgba(45,212,191,0.1);
-      border:1.5px solid var(--border-teal);
-      backdrop-filter:blur(8px);
-      transition:background .2s,box-shadow .2s;
-    }
-    .btn-back:hover{
-      background:rgba(45,212,191,0.18);
-      box-shadow:0 4px 24px var(--accent-glow);
-    }
-
-    .footer-band{
-      background:rgba(0,0,0,0.3);border-top:1px solid var(--border);
-      padding:40px 0;text-align:center;
-    }
-    .footer-copy{font-size:14px;color:var(--text-2);}
-
-    @keyframes rise{to{opacity:1;transform:translateY(0);}}
-
-    @media(max-width:600px){
-      .card{padding:40px 24px;}
-      h1{font-size:28px;}
-      .sub{font-size:15px;}
-    }
+    .home:hover{color:var(--accent);border-color:var(--accent);}
   </style>
 </head>
 <body>
-
-<div class="container">
-  <nav class="nav">
-    <span class="nav-logo">jadpal.ai</span>
-  </nav>
-</div>
-
-<main class="main">
-  <div class="card">
-
-    <div class="check-ring">
-      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="18" cy="18" r="17" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.4"/>
-        <path d="M10 18.5L15.5 24L26 13" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </div>
-
-    <h1>Application received!</h1>
-
-    <p class="sub">
-      Thanks for applying. We'll review your details and <strong>reach out within 24 hours</strong>
-      if you qualify for a free automation audit.
-    </p>
-
-    <a class="btn-back" href="index.html">← Back to jadpal.ai</a>
-
-  </div>
-</main>
-
-<footer class="footer-band">
-  <p class="footer-copy">jadpal.ai &copy; 2026 &ndash; All rights reserved.</p>
-</footer>
-
+  <div class="mark">&#10003;</div>
+  <h1>You're booked.</h1>
+  <p>The invitation is in your inbox with the call link. If you want to make the thirty minutes count, reply to it with the system we will be talking about &mdash; what it does, who it touches, and where it runs.</p>
+  <a class="home" href="index.html">Back to jadpal.com</a>
 </body>
 </html>

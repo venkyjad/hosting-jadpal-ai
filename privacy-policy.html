@@ -1,111 +1,117 @@
 <!doctype html>
 <html dir="ltr" lang="en">
 <head>
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy — jadpal.ai</title>
-  <meta name="robots" content="noindex">
+  <title>Privacy Policy — Jadpal Venkatesh</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <meta name="description" content="Privacy policy for jadpal.com — what is collected, how it is used, and how to have it deleted.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --bg:           #071e1b;
-      --surface:      rgba(255,255,255,0.06);
-      --accent:       #2dd4bf;
-      --accent-glow:  rgba(45,212,191,0.35);
-      --text-1:       #ffffff;
-      --text-2:       rgba(255,255,255,0.65);
-      --text-3:       rgba(255,255,255,0.25);
-      --border:       rgba(255,255,255,0.12);
+    :root{
+      --paper:#FAF8F4;--card:#FFFFFF;--ink:#131519;--ink-2:#4C525A;--ink-3:#878E97;
+      --line:rgba(19,21,25,.13);--line-soft:rgba(19,21,25,.07);--accent:#17513E;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --paper:#0D0F11;--card:#151819;--ink:#F3F1ED;--ink-2:#A8AFB6;--ink-3:#767D85;
+        --line:rgba(243,241,237,.15);--line-soft:rgba(243,241,237,.08);--accent:#77D0AC;
+      }
     }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-    html{
-      background: linear-gradient(160deg, #071e1b 0%, #0d3530 45%, #093028 70%, #071e1b 100%);
-      background-attachment:fixed;
-      min-height:100%;
-    }
     body{
-      background:transparent;
-      color:var(--text-1);
-      font-family:'Inter',sans-serif;
-      font-size:16px;
-      line-height:1.5;
-      -webkit-font-smoothing:antialiased;
-      min-height:100vh;
+      background:var(--paper);color:var(--ink);
+      font-family:'Inter',system-ui,-apple-system,sans-serif;
+      font-size:16.5px;line-height:1.68;-webkit-font-smoothing:antialiased;
+      display:flex;flex-direction:column;min-height:100vh;
     }
-    a{text-decoration:none;color:var(--accent);}
-    a:hover{text-decoration:underline;}
-    .container{width:100%;max-width:760px;margin:0 auto;padding:80px 20px 120px;}
-    .eyebrow{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px;}
-    h1{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-.02em;margin-bottom:8px;font-weight:900;}
-    .updated{font-size:13px;color:var(--text-3);margin-bottom:48px;}
-    h2{font-size:19px;font-weight:700;margin:40px 0 14px;letter-spacing:-.01em;}
-    p,li{font-size:15.5px;line-height:1.7;color:var(--text-2);}
-    p{margin-bottom:16px;}
-    ul{margin:0 0 16px;padding-left:20px;}
-    li{margin-bottom:8px;}
-    .card{
-      background:var(--surface);
-      border:1px solid var(--border);
-      border-radius:14px;
-      padding:24px;
-      margin:24px 0;
-      box-shadow:0 4px 24px rgba(0,0,0,0.35),0 1px 0 rgba(255,255,255,0.06) inset;
+    a{color:inherit;}
+    a:not(.brand):not(.back){color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line);}
+    a:not(.brand):not(.back):hover{border-color:var(--accent);}
+    .brand,.back{text-decoration:none;}
+    .wrap{width:100%;max-width:760px;margin:0 auto;padding:0 24px;}
+    .nav{border-bottom:1px solid var(--line-soft);}
+    .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:760px;}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:500;font-size:15px;}
+    .brand .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);}
+    .back{font-size:14.5px;color:var(--ink-2);}
+    .back:hover{color:var(--ink);}
+    main{flex:1;padding:56px 0 72px;}
+    h1{
+      font-family:'Newsreader',Georgia,serif;font-weight:400;
+      font-size:clamp(32px,4.6vw,44px);line-height:1.12;letter-spacing:-.022em;
     }
-    .back{display:inline-block;margin-top:56px;font-size:13px;color:var(--text-3);}
-    strong{color:var(--text-1);}
+    .updated{margin-top:12px;color:var(--ink-3);font-size:14.5px;}
+    h2{
+      font-family:'Newsreader',Georgia,serif;font-weight:500;
+      font-size:23px;letter-spacing:-.015em;margin:40px 0 12px;
+    }
+    p{margin-top:14px;color:var(--ink-2);}
+    p.first{margin-top:26px;}
+    ul{margin:14px 0 0 0;padding-left:0;list-style:none;}
+    li{position:relative;padding-left:20px;margin-top:10px;color:var(--ink-2);}
+    li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--accent);}
+    footer{padding:30px 0;font-size:14px;color:var(--ink-3);border-top:1px solid var(--line-soft);}
+    .foot-in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;max-width:760px;}
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="eyebrow">jadpal.ai</div>
+
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><span class="dot"></span>Jadpal Venkatesh</a>
+    <a class="back" href="index.html">&larr; Back</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: July 3, 2026</div>
+    <p class="updated">Last updated: 6 September 2026</p>
 
-    <p>This policy explains what information jadpal.ai ("we", "us") collects when you interact with our ads, forms, and booking flow, and how we use it.</p>
+    <p class="first">This policy covers jadpal.com and explains what information is collected when you visit the site, book a call, or get in touch, and what is done with it.</p>
 
-    <h2>What we collect</h2>
-    <p>When you submit a lead form on Facebook or Instagram, or message us on WhatsApp, we collect:</p>
+    <h2>What is collected</h2>
     <ul>
-      <li>Your name, phone number, and email address</li>
-      <li>Answers to any qualifying questions you provide (e.g. business type, lead volume)</li>
-      <li>Messages you send us via WhatsApp, and call recordings/transcripts if we call you</li>
-      <li>Booking details if you schedule a call with us via Cal.com</li>
+      <li><strong>Booking details</strong> &mdash; your name, email address, timezone and anything you write in the booking form when you schedule a call.</li>
+      <li><strong>Correspondence</strong> &mdash; the content of emails or messages you send, and any reply.</li>
+      <li><strong>Advertising and analytics signals</strong> &mdash; the Meta Pixel runs on this site and records page views and booking events, together with the technical data your browser sends, such as IP address and user agent.</li>
+      <li><strong>Ad enquiries</strong> &mdash; if you reach out through a Meta lead form or WhatsApp, the contact details and answers you supply there.</li>
     </ul>
 
-    <h2>How we use it</h2>
-    <p>We use your information solely to follow up about the service you inquired about:</p>
+    <h2>How it is used</h2>
+    <p>Solely to respond to you and to run the conversation you started: confirming and preparing for a call, replying to your message, and measuring which advertising reaches people who find the work relevant.</p>
+    <p>Your information is not sold, and it is not used for anything beyond the purposes above.</p>
+
+    <h2>Who it is shared with</h2>
+    <p>Each of these receives only the data needed to perform its function:</p>
     <ul>
-      <li>Contacting you by WhatsApp, SMS, phone call, or email to qualify your inquiry and schedule a call</li>
-      <li>This may include an AI-assisted voice call or automated WhatsApp message if you don't respond to our initial outreach</li>
-      <li>Sending you a booking link and call reminders</li>
+      <li><strong>Cal.com</strong> &mdash; scheduling and calendar invitations.</li>
+      <li><strong>Meta (Facebook and Instagram)</strong> &mdash; the advertising pixel and, where applicable, the lead form you submitted.</li>
+      <li><strong>Google Fonts</strong> &mdash; serves the typefaces used on this site, which involves your browser requesting files from Google.</li>
+      <li><strong>GitHub Pages</strong> &mdash; hosts this site and processes standard server request data.</li>
     </ul>
-    <p>We do not sell your data, and we do not use it for anything beyond following up on your inquiry.</p>
 
-    <h2>Who we share it with</h2>
-    <p>We use the following services to operate this process. Each only receives the data needed to perform its function:</p>
-    <div class="card">
-      <ul>
-        <li><strong>Meta (Facebook/Instagram)</strong> — the ad platform and lead form you submitted through</li>
-        <li><strong>WhatsApp Business Platform</strong> — to message you</li>
-        <li><strong>Cal.com</strong> — to manage call bookings</li>
-        <li><strong>Retell AI</strong> — to place a follow-up voice call if applicable</li>
-        <li><strong>Airtable</strong> — our internal CRM, where your contact record is stored</li>
-      </ul>
-    </div>
-
-    <h2>How long we keep it</h2>
-    <p>We retain your information for as long as needed to respond to your inquiry and for a reasonable period afterward for record-keeping. You can request deletion at any time (see below).</p>
+    <h2>How long it is kept</h2>
+    <p>Booking records and correspondence are retained for as long as needed to respond to your enquiry and for a reasonable period afterwards for record keeping. You can ask for deletion at any time.</p>
 
     <h2>Your rights</h2>
-    <p>You can ask us to access, correct, or delete your data, or to stop contacting you, at any time by messaging us on WhatsApp or emailing <a href="mailto:jadpal.ai@gmail.com">jadpal.ai@gmail.com</a>.</p>
-
-    <a class="back" href="/">← jadpal.ai</a>
+    <p>You can ask to access, correct or delete your data, or to stop being contacted, at any time. Email <a href="mailto:jadpal.ai@gmail.com">jadpal.ai@gmail.com</a> and it will be actioned.</p>
+    <p>You can also opt out of pixel-based advertising measurement through your Meta ad settings or by blocking third-party trackers in your browser.</p>
   </div>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>&copy; 2026 Jadpal Venkatesh</span>
+    <span><a href="index.html">jadpal.com</a></span>
+  </div>
+</footer>
+
 </body>
 </html>
